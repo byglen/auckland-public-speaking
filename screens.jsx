@@ -119,7 +119,7 @@ const BANK_DETAILS = {
  *  the group every six months. `raised` is kept up to date as transfers come
  *  in but is not shown on screen at the moment (Glen removed it "for now"). */
 const KOHA = {
-  raised: 38,
+  raised: 303,
   target: 200
 };
 
